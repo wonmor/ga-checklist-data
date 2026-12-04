@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "panels": {
+  "c152": {
+   "file": "panels/c152.json",
+   "sha256": "9441063f44a778c014f1186c2f51e3338c8cb8cf3f0e817634953adb9474b73c",
+   "bytes": 10464,
+   "version": 1,
+   "title": "Two-seat high-wing trainer panel, analogue (simplified)"
+  },
+  "c172s": {
+   "file": "panels/c172s.json",
+   "sha256": "23e8857efd051b15bd0df114fd26406895e369ba7b89f7dcbbdd849029da49be",
+   "bytes": 11223,
+   "version": 1,
+   "title": "Four-seat high-wing trainer panel, analogue (simplified)"
+  },
+  "c182t": {
+   "file": "panels/c182t.json",
+   "sha256": "8364725c8625650c77b26378a147d8a56b38a09e7f06a7fae11d63da6b64e6f9",
+   "bytes": 12439,
+   "version": 1,
+   "title": "Four-seat high-wing glass panel, two screens (simplified)"
+  },
+  "pa28": {
+   "file": "panels/pa28.json",
+   "sha256": "507812cfdcb2dab93cea4d609295ceaeae2cb0bd82e95e0bf47b2d27622c6276",
+   "bytes": 10918,
+   "version": 1,
+   "title": "Four-seat low-wing trainer panel, analogue (simplified)"
+  },
+  "pa28r": {
+   "file": "panels/pa28r.json",
+   "sha256": "03ff5618f16ed9187a1a0373ab057138e81561d196c6149dc064c2f7bdb2fb2f",
+   "bytes": 11819,
+   "version": 1,
+   "title": "Four-seat low-wing retractable panel, analogue (simplified)"
+  },
+  "pa44": {
+   "file": "panels/pa44.json",
+   "sha256": "7438709b3ad9d6a9b044e9767f860fc63f6695eb758f50c0f0b32bc768a9e995",
+   "bytes": 13721,
+   "version": 1,
+   "title": "Light twin low-wing panel, analogue (simplified)"
+  },
+  "sr2x": {
+   "file": "panels/sr2x.json",
+   "sha256": "1829da8b3fb6c76b26c5c16bc3642e1731440b5ceceff19a34423a0351231d38",
+   "bytes": 11941,
+   "version": 1,
+   "title": "Four-seat low-wing composite glass panel with side sticks (simplified)"
+  }
+ }
+}
